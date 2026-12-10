@@ -1,6 +1,8 @@
 ### Hi, I'm Thiago 👋
 ![Bem-vindo à festa, amigo](https://media.giphy.com/media/VUOMN3AJbxSeY/giphy.gif)
 
+### Hi, I'm Thiago 👋
+
 **QA Engineer by day ☀️ and Test Automation Builder by night 🌙**
 
 QA analyst with **6+ years of experience**, now growing in **test automation**;  
