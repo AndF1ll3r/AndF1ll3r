@@ -1,23 +1,27 @@
 <img src="https://media.giphy.com/media/rV7ASrmCbqmbw9M2gk/giphy.gif" alt="Este é o Caminho!" width="300" />
 
-# Hey, I'm Thiago!
+<p align="center">
+  <img src="assets/qa-manga.gif" alt="Manga panel of Thiago at his laptop, with Cypress, Postman, and UI and API testing" width="760">
+</p>Hey, I'm Thiago!
+I'm a QA analyst with 6+ years of experience and a soft spot for edge cases. I write UI (E2E) and API tests to cover the happy path and see what happens when things go sideways.
 
-I'm a QA analyst with **6+ years of experience** and a soft spot for edge cases. I write **UI (E2E)** and **API** tests to cover the happy path and see what happens when things go sideways.
+I work with Cypress, Postman, JavaScript, and Node.js, and run tests in CI with GitHub Actions. Lately, I've been using custom commands, fixtures, and test data to make my Cypress suites easier to maintain.
+What I've built
+Book Catalog tests. Cypress tests for the catalog, with CI runs on pushes and pull requests. hub-de-leitura-cypress
 
-I use GitHub Actions to run tests in CI. Lately, I've been getting better at keeping Cypress suites easy to maintain with custom commands, fixtures, and test data.
+Book Catalog API collection. Postman requests for GET, POST, PUT, and DELETE, with status checks for successful requests and expected errors. hub-de-leitura-postman
 
-## What I work with
+My QA study repo. A place for my exercises, practice challenges, and study notes. qa-learning-hub
 
-**Testing** · Cypress, Postman  
-**Code and tools** · JavaScript, Node.js, Git, GitHub Actions, VS Code
+Always happy to talk about manual testing, automation, or the bug that only shows up on the second try.
+<p align="center">
+  <img src="assets/test-complete.gif" alt="Manga panel with an animated check mark and the words Test Complete" width="480">
+</p>
 
-## What I've built
 
-- **Book Catalog tests** using Cypress and JavaScript, with CI runs on pushes and pull requests. [hub-de-leitura-cypress](https://github.com/AndF1ll3r/hub-de-leitura-cypress)
-- **Book Catalog API collection** in Postman covering GET, POST, PUT, and DELETE, with status checks for successful requests and expected errors. [hub-de-leitura-postman](https://github.com/AndF1ll3r/hub-de-leitura-postman)
-- **My QA study repo**, where I keep exercises, practice challenges, and study notes. [qa-learning-hub](https://github.com/AndF1ll3r/qa-learning-hub)
-
-Always happy to talk about manual testing, automation, or how QA fits into a team's day-to-day.
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
 
 ### 👾 Contribution Pac-Man
 
