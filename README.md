@@ -1,4 +1,5 @@
 ### Hi, I'm Thiago 👋
+![Bem-vindo à festa, amigo](https://media.giphy.com/media/VUOMN3AJbxSeY/giphy.gif)
 
 **QA Engineer by day ☀️ and Test Automation Builder by night 🌙**
 
