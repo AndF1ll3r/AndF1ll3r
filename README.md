@@ -80,8 +80,38 @@
   </picture>
 </p>
 
+---
+
 <div align="center">
   <img src="assets/brown-bye.gif" width="90" alt="Brown LINE Friends a despedir-se" />
   <br>
   <sub><i>"Quality is never an accident; it is always the result of intelligent effort."</i></sub>
 </div>
+
+<br>
+
+Here are some <a href="https://cultofthepartyparrot.com/"><img src="https://cultofthepartyparrot.com/parrots/hd/parrot.gif" width="22" alt="party parrot" /> party parrots</a>:
+
+<p align="center">
+  <img src="https://cultofthepartyparrot.com/parrots/hd/githubparrot.gif" width="32" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/indiaparrot.gif" width="32" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/shuffleparrot.gif" width="32" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/fastparrot.gif" width="32" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/slowparrot.gif" width="32" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/aussieparrot.gif" width="32" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/gothparrot.gif" width="32" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/dealwithitparrot.gif" width="32" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/hypnoparrot.gif" width="32" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/beerparrot.gif" width="32" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/bananaparrot.gif" width="32" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/laptopparrot.gif" width="32" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/portalparrot.gif" width="32" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/twinparrot.gif" width="32" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/sassyparrot.gif" width="32" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/invisibleparrot.gif" width="32" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/scientistparrot.gif" width="32" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/pirateparrot.gif" width="32" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/footballparrot.gif" width="32" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/illuminatiparrot.gif" width="32" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/mustacheparrot.gif" width="32" />
+</p>
