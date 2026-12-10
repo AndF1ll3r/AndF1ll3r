@@ -1,4 +1,3 @@
-### Hi, I'm Thiago 👋
 ![Bem-vindo à festa, amigo](https://media.giphy.com/media/VUOMN3AJbxSeY/giphy.gif)
 
 ### Hi, I'm Thiago 👋
