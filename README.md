@@ -87,29 +87,3 @@
   <br>
   <sub><i>"Quality is never an accident; it is always the result of intelligent effort."</i></sub>
 </div>
-
-<br>
-
-Here are some <a href="https://cultofthepartyparrot.com/"><img src="https://cultofthepartyparrot.com/parrots/parrot.gif" width="20" alt="party parrot" /> party parrots</a>:
-
-<p>
-  <img src="https://cultofthepartyparrot.com/parrots/githubparrot.gif" width="28" />
-  <img src="https://cultofthepartyparrot.com/parrots/shuffleparrot.gif" width="28" />
-  <img src="https://cultofthepartyparrot.com/parrots/fastparrot.gif" width="28" />
-  <img src="https://cultofthepartyparrot.com/parrots/slowparrot.gif" width="28" />
-  <img src="https://cultofthepartyparrot.com/parrots/aussieparrot.gif" width="28" />
-  <img src="https://cultofthepartyparrot.com/parrots/gothparrot.gif" width="28" />
-  <img src="https://cultofthepartyparrot.com/parrots/dealwithitparrot.gif" width="28" />
-  <img src="https://cultofthepartyparrot.com/parrots/hypnoparrot.gif" width="28" />
-  <img src="https://cultofthepartyparrot.com/parrots/beerparrot.gif" width="28" />
-  <img src="https://cultofthepartyparrot.com/parrots/bananaparrot.gif" width="28" />
-  <img src="https://cultofthepartyparrot.com/parrots/laptopparrot.gif" width="28" />
-  <img src="https://cultofthepartyparrot.com/parrots/portalparrot.gif" width="28" />
-  <img src="https://cultofthepartyparrot.com/parrots/twinparrot.gif" width="28" />
-  <img src="https://cultofthepartyparrot.com/parrots/sassyparrot.gif" width="28" />
-  <img src="https://cultofthepartyparrot.com/parrots/scientistparrot.gif" width="28" />
-  <img src="https://cultofthepartyparrot.com/parrots/pirateparrot.gif" width="28" />
-  <img src="https://cultofthepartyparrot.com/parrots/footballparrot.gif" width="28" />
-  <img src="https://cultofthepartyparrot.com/parrots/illuminatiparrot.gif" width="28" />
-  <img src="https://cultofthepartyparrot.com/parrots/mustacheparrot.gif" width="28" />
-</p>
