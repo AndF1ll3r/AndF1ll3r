@@ -1,4 +1,4 @@
-<img src="https://media.giphy.com/media/VUOMN3AJbxSeY/giphy.gif" alt="Bem-vindo à festa, amigo" width="300" />
+<img src="https://media.giphy.com/media/rV7ASrmCbqmbw9M2gk/giphy.gif" alt="Este é o Caminho!" width="300" />
 
 ### Hi, I'm Thiago 👋
 
