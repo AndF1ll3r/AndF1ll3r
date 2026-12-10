@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://media.giphy.com/media/VUOMN3AJbxSeY/giphy.gif" alt="Bem-vindo à festa, amigo" width="300" />
-</p>
+<img src="https://media.giphy.com/media/VUOMN3AJbxSeY/giphy.gif" alt="Bem-vindo à festa, amigo" width="300" />
 
 ### Hi, I'm Thiago 👋
 
