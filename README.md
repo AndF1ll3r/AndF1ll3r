@@ -2,7 +2,7 @@
 
 **QA Engineer by day ☀️ and Test Automation Builder by night 🌙**
 
-QA analyst with **4+ years of experience**, now growing in **test automation**;  
+QA analyst with **6+ years of experience**, now growing in **test automation**;  
 Automating **UI (E2E)** and **API** tests across positive and negative scenarios;
 
 - ⚙️ I run daily with: `Cypress` `Postman` `GitHub Actions` `JavaScript` `Node.js` `Git`
