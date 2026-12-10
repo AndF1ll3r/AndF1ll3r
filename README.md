@@ -90,28 +90,26 @@
 
 <br>
 
-Here are some <a href="https://cultofthepartyparrot.com/"><img src="https://cultofthepartyparrot.com/parrots/hd/parrot.gif" width="22" alt="party parrot" /> party parrots</a>:
+Here are some <a href="https://cultofthepartyparrot.com/"><img src="https://cultofthepartyparrot.com/parrots/parrot.gif" width="20" alt="party parrot" /> party parrots</a>:
 
-<p align="center">
-  <img src="https://cultofthepartyparrot.com/parrots/hd/githubparrot.gif" width="32" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/indiaparrot.gif" width="32" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/shuffleparrot.gif" width="32" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/fastparrot.gif" width="32" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/slowparrot.gif" width="32" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/aussieparrot.gif" width="32" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/gothparrot.gif" width="32" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/dealwithitparrot.gif" width="32" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/hypnoparrot.gif" width="32" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/beerparrot.gif" width="32" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/bananaparrot.gif" width="32" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/laptopparrot.gif" width="32" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/portalparrot.gif" width="32" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/twinparrot.gif" width="32" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/sassyparrot.gif" width="32" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/invisibleparrot.gif" width="32" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/scientistparrot.gif" width="32" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/pirateparrot.gif" width="32" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/footballparrot.gif" width="32" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/illuminatiparrot.gif" width="32" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/mustacheparrot.gif" width="32" />
+<p>
+  <img src="https://cultofthepartyparrot.com/parrots/githubparrot.gif" width="28" />
+  <img src="https://cultofthepartyparrot.com/parrots/shuffleparrot.gif" width="28" />
+  <img src="https://cultofthepartyparrot.com/parrots/fastparrot.gif" width="28" />
+  <img src="https://cultofthepartyparrot.com/parrots/slowparrot.gif" width="28" />
+  <img src="https://cultofthepartyparrot.com/parrots/aussieparrot.gif" width="28" />
+  <img src="https://cultofthepartyparrot.com/parrots/gothparrot.gif" width="28" />
+  <img src="https://cultofthepartyparrot.com/parrots/dealwithitparrot.gif" width="28" />
+  <img src="https://cultofthepartyparrot.com/parrots/hypnoparrot.gif" width="28" />
+  <img src="https://cultofthepartyparrot.com/parrots/beerparrot.gif" width="28" />
+  <img src="https://cultofthepartyparrot.com/parrots/bananaparrot.gif" width="28" />
+  <img src="https://cultofthepartyparrot.com/parrots/laptopparrot.gif" width="28" />
+  <img src="https://cultofthepartyparrot.com/parrots/portalparrot.gif" width="28" />
+  <img src="https://cultofthepartyparrot.com/parrots/twinparrot.gif" width="28" />
+  <img src="https://cultofthepartyparrot.com/parrots/sassyparrot.gif" width="28" />
+  <img src="https://cultofthepartyparrot.com/parrots/scientistparrot.gif" width="28" />
+  <img src="https://cultofthepartyparrot.com/parrots/pirateparrot.gif" width="28" />
+  <img src="https://cultofthepartyparrot.com/parrots/footballparrot.gif" width="28" />
+  <img src="https://cultofthepartyparrot.com/parrots/illuminatiparrot.gif" width="28" />
+  <img src="https://cultofthepartyparrot.com/parrots/mustacheparrot.gif" width="28" />
 </p>
