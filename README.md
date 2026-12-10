@@ -1,28 +1,20 @@
-<div align="center">
-  <img src="assets/brown-wave.gif" width="110" alt="Brown LINE Friends a acenar" />
-  <h1>Hi, I'm Thiago 👋</h1>
-  <p>
-    <i>⚡ Break things on purpose, prioritize what matters. 🚀</i>
-  </p>
-  <p>
-    <b>QA Engineer · Test Automation · API Testing · CI</b>
-  </p>
+<img src="assets/brown-wave.gif" width="90" alt="Brown LINE Friends a acenar" />
 
-  <p>
-    <img src="https://img.shields.io/badge/Cypress-E2E%20Testing-06C755?style=for-the-badge&logo=cypress&logoColor=white" />
-    <img src="https://img.shields.io/badge/Postman-API%20Testing-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-    <img src="https://img.shields.io/badge/GitHub%20Actions-CI-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  </p>
-</div>
+## Hi, I'm Thiago 👋
 
----
+**QA Engineer by day ☀️ and Test Automation Builder by night 🌙**
+
+QA analyst with **4+ years of experience**, now growing in **test automation**;  
+Automating **UI (E2E)** and **API** tests across positive and negative scenarios;
+
+- ⚙️ I run daily with: `Cypress` `Postman` `GitHub Actions` `JavaScript` `Node.js` `Git`
+- 🌱 Currently learning: **Cypress best practices** (custom commands, fixtures, test data)
+- 🚀 Featured projects: [`hub-de-leitura-cypress`](https://github.com/AndF1ll3r/hub-de-leitura-cypress), [`hub-de-leitura-postman`](https://github.com/AndF1ll3r/hub-de-leitura-postman), [`qa-learning-hub`](https://github.com/AndF1ll3r/qa-learning-hub)
+- 💬 `ping` me about **manual and automated testing**, **QA processes**, **Postman**, **Cypress**
 
 ## 👨‍💻 About me
 
-<p align="center">
-  <img src="assets/cony-brown.gif" width="130" alt="Cony e Brown LINE Friends" />
-</p>
+<img src="assets/cony-brown.gif" width="120" alt="Cony e Brown LINE Friends" />
 
 - 🧪 QA analyst with **4+ years of experience**, now growing in **test automation**
 - 🎯 I automate **UI (E2E)** and **API** tests, covering positive and negative scenarios
@@ -30,25 +22,19 @@
 - 🌱 Currently learning: **Cypress best practices** (custom commands, fixtures, test data)
 - 💬 Ask me about: manual and automated testing, QA processes, Postman, Cypress
 
----
-
 ## 🛠️ Tech stack
 
-<div align="center">
-  <p><b>Testing & Quality</b></p>
-  <img src="https://skillicons.dev/icons?i=cypress,postman&theme=dark" />
-  <br><br>
-  <p><b>Languages, CI & Tools</b></p>
-  <img src="https://skillicons.dev/icons?i=js,nodejs,git,github,githubactions,vscode&theme=dark" />
-</div>
+**Testing**
 
----
+<img src="https://skillicons.dev/icons?i=cypress,postman&theme=dark" />
+
+**Languages and tools**
+
+<img src="https://skillicons.dev/icons?i=js,nodejs,git,github,githubactions,vscode&theme=dark" />
 
 ## 🚀 Featured projects
 
-<p align="center">
-  <img src="assets/sally-celebrate.gif" width="90" alt="Sally LINE Friends a celebrar" />
-</p>
+<img src="assets/sally-celebrate.gif" width="85" alt="Sally LINE Friends a celebrar" />
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
@@ -56,11 +42,8 @@
 | [**hub-de-leitura-postman**](https://github.com/AndF1ll3r/hub-de-leitura-postman) | Postman collection for the Book Catalog API: GET, POST, PUT and DELETE, with positive and negative scenarios and status code validations | `Postman` `REST API` |
 | [**qa-learning-hub**](https://github.com/AndF1ll3r/qa-learning-hub) | A curated collection of QA exercises, practice challenges and study guides | `Documentation` `QA` |
 
----
-
 <details>
 <summary><b>📜 Certifications</b> (click to expand)</summary>
-<br>
 
 - ✅ **ASTFC:** Accredited Software Testing Fundamentals
 - ✅ **Lean Six Sigma:** White Belt
@@ -68,25 +51,17 @@
 
 </details>
 
----
-
 ## 🐍 Contribution snake
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/output/github-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/output/github-snake.svg" />
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/output/github-snake.svg" />
+</picture>
 
----
+<img src="assets/brown-bye.gif" width="85" alt="Brown LINE Friends a despedir-se" />
 
-<div align="center">
-  <img src="assets/brown-bye.gif" width="90" alt="Brown LINE Friends a despedir-se" />
-  <br>
-  <sub><i>"Quality is never an accident; it is always the result of intelligent effort."</i></sub>
-</div>
+<sub><i>"Quality is never an accident; it is always the result of intelligent effort."</i></sub>
 
 Here are some [🦜 party parrots](https://cultofthepartyparrot.com):
 
