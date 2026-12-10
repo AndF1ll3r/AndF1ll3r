@@ -12,7 +12,7 @@ Automating **UI (E2E)** and **API** tests across positive and negative scenarios
 
 ### 👨‍💻 About me
 
-- 🧪 QA analyst with **4+ years of experience**, now growing in **test automation**
+- 🧪 QA analyst with **6+ years of experience**, now growing in **test automation**
 - 🎯 I automate **UI (E2E)** and **API** tests, covering positive and negative scenarios
 - ⚙️ I run my tests in a **CI pipeline** with GitHub Actions
 - 🌱 Currently learning: **Cypress best practices** (custom commands, fixtures, test data)
