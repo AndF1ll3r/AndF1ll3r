@@ -22,8 +22,6 @@ Always happy to talk about manual testing, automation, or the bug that only show
   <img src="assets/test-complete.gif" alt="Manga panel with an animated check mark and the words Test Complete" width="480">
 </p>
 
-<img src="https://media.giphy.com/media/rV7ASrmCbqmbw9M2gk/giphy.gif" alt="Este é o Caminho!" width="300" />
-
 ### 👾 Contribution Pac-Man
 
 <picture>
