@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://media.tenor.com/2Ro58_iS36IAAAAi/brown-bear-line-friends.gif" width="110" alt="Brown LINE Friends acenando" />
+  <img src="assets/brown-wave.gif" width="110" alt="Brown LINE Friends a acenar" />
   <h1>Hi, I'm Thiago 👋</h1>
   <p>
     <i>⚡ Break things on purpose, prioritize what matters. 🚀</i>
@@ -20,22 +20,15 @@
 
 ## 👨‍💻 About me
 
-<table>
-  <tr>
-    <td>
-      <ul>
-        <li>🧪 QA analyst with <b>4+ years of experience</b>, now scaling in <b>test automation</b></li>
-        <li>🎯 I automate <b>UI (E2E)</b> and <b>API</b> tests, covering positive and negative scenarios</li>
-        <li>⚙️ I run automated suites inside <b>CI pipelines</b> using GitHub Actions</li>
-        <li>🌱 Currently mastering: <b>Cypress best practices</b> (custom commands, fixtures, dynamic test data)</li>
-        <li>💬 Ask me about: manual & automated testing, QA strategy, Postman, and Cypress</li>
-      </ul>
-    </td>
-    <td width="160" align="center">
-      <img src="https://media.tenor.com/89P2r2R4z8MAAAAi/cony-brown.gif" width="130" alt="Cony e Brown estudando" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/cony-brown.gif" width="130" alt="Cony e Brown LINE Friends" />
+</p>
+
+- 🧪 QA analyst with **4+ years of experience**, now growing in **test automation**
+- 🎯 I automate **UI (E2E)** and **API** tests, covering positive and negative scenarios
+- ⚙️ I run my tests in a **CI pipeline** with GitHub Actions
+- 🌱 Currently learning: **Cypress best practices** (custom commands, fixtures, test data)
+- 💬 Ask me about: manual and automated testing, QA processes, Postman, Cypress
 
 ---
 
@@ -54,7 +47,7 @@
 ## 🚀 Featured projects
 
 <p align="center">
-  <img src="https://media.tenor.com/tEBoZu1ISJ8AAAAi/sally-line-friends.gif" width="90" alt="Sally comemorando" />
+  <img src="assets/sally-celebrate.gif" width="90" alt="Sally LINE Friends a celebrar" />
 </p>
 
 | Project | What it does | Stack |
@@ -88,7 +81,7 @@
 </p>
 
 <div align="center">
-  <img src="https://media.tenor.com/1-2_d_f-B2AAAAAi/line-friends-brown.gif" width="90" alt="Brown dando tchau" />
+  <img src="assets/brown-bye.gif" width="90" alt="Brown LINE Friends a despedir-se" />
   <br>
   <sub><i>"Quality is never an accident; it is always the result of intelligent effort."</i></sub>
 </div>
