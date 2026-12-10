@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/qa-manga.gif" alt="Manga panel of Thiago at his laptop, with Cypress, Postman, and UI and API testing" width="760">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/main/assets/qa-manga-dark.gif">
+    <img src="assets/qa-manga.gif" alt="Filler, QA Engineer, Cypress and Postman, UI and API testing. Black-and-white manga panel." width="760">
+  </picture>
 </p>
 
 # Hey, I'm Thiago!
