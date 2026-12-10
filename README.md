@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/main/assets/qa-manga-dark.gif">
-    <img src="assets/qa-manga.gif" alt="Filler, QA Engineer, Cypress and Postman, UI and API testing. Black-and-white manga panel." width="760">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/main/assets/filler-retrato-dark.gif">
+    <img src="assets/filler-retrato-light.gif" alt="Filler, QA Engineer, Cypress and Postman, UI and API testing. Black-and-white manga panel." width="760">
   </picture>
 </p>
 
