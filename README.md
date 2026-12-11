@@ -1,10 +1,6 @@
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/filler-retrato-dark.gif">
-    <source media="(prefers-color-scheme: light)" srcset="assets/filler-retrato-light.gif">
-    <img src="assets/filler-retrato-light.gif" alt="Filler, QA Engineer" width="760">
-  </picture>
+  <img src="assets/chapolin-banner.png" alt="Chapolin Colorado - QA Engineer - Sin City Style" width="760">
 </p>
 
 # Hey, I'm Thiago!
