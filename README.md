@@ -1,8 +1,9 @@
 
 <p align="center">
-  <img src="assets/chapolin-banner.png" alt="Chapolin Colorado - QA Engineer - Sin City Style" width="760">
+  <img src="assets/chapolin-banner.png"
+       alt="Chapolin Colorado - QA Engineer"
+       width="760">
 </p>
-
 # Hey, I'm Thiago!
 
 I'm a QA analyst with **6+ years of experience** and a soft spot for edge cases. I write **UI (E2E)** and **API** tests to cover the happy path and see what happens when things go sideways.
