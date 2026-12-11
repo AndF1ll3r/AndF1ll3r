@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="assets/chapolin-banner_edited.png"
        alt="Chapolin Colorado - QA Engineer"
