@@ -1,9 +1,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/main/assets/chapolin-banner-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/main/assets/chapolin-banner-light.png">
-    <img src="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/main/assets/chapolin-banner-light.png" alt="Filler, QA Engineer, Cypress and Postman." width="760">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/filler-retrato-dark.gif">
+    <source media="(prefers-color-scheme: light)" srcset="assets/filler-retrato-light.gif">
+    <img src="assets/filler-retrato-light.gif" alt="Filler, QA Engineer" width="760">
   </picture>
 </p>
 
