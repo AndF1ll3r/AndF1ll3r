@@ -2,7 +2,8 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/main/assets/chapolin-banner-dark.png">
-    <img src="assets/chapolin-banner-light.png" alt="Filler, QA Engineer, Chapolin Colorado Manga, Cypress and Postman." width="760">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/main/assets/chapolin-banner-light.png">
+    <img src="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/main/assets/chapolin-banner-light.png" alt="Filler, QA Engineer, Cypress and Postman." width="760">
   </picture>
 </p>
 
@@ -33,9 +34,9 @@ Always happy to talk about manual testing, automation, or the bug that only show
 ### 👾 Contribution Pac-Man
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/output/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/output/pacman-contribution-graph.svg" />
-  <img alt="pacman-contribution-graph" src="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/output/pacman-contribution-graph.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/output/pacman-contribution-graph.svg">
+  <img alt="pacman-contribution-graph" src="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/output/pacman-contribution-graph.svg">
 </picture>
 
 <sub><i>"Quality is never an accident; it is always the result of intelligent effort."</i></sub>
