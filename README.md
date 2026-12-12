@@ -18,10 +18,6 @@ Always happy to talk about manual testing, automation, or the bug that only show
   <i>"Don't panic! My automated tests will save the day."</i>
 </p>
 
-<p align="center">
-  <img src="assets/test-complete.gif" alt="Manga panel with an animated check mark and the words Test Complete" width="480">
-</p>
-
 ### 👾 Contribution Pac-Man
 
 <picture>
