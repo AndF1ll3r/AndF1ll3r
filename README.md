@@ -4,6 +4,16 @@ I'm a QA analyst with **6+ years of experience** and a soft spot for edge cases.
 
 I work with **Cypress**, **Postman**, **JavaScript**, and **Node.js**, and run tests in CI with **GitHub Actions**. Lately, I've been using custom commands, fixtures, and test data to make my Cypress suites easier to maintain.
 
+### 👾 Contribution Pac-Man
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/output/pacman-contribution-graph.svg">
+  <img alt="pacman-contribution-graph" src="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/output/pacman-contribution-graph.svg">
+</picture>
+
+<sub><i>"Quality is never an accident; it is always the result of intelligent effort."</i></sub>
+
 ## What I've built
 
 **Book Catalog tests.** Cypress tests for the catalog, with CI runs on pushes and pull requests. [hub-de-leitura-cypress](https://github.com/AndF1ll3r/hub-de-leitura-cypress)
@@ -17,16 +27,6 @@ Always happy to talk about manual testing, automation, or the bug that only show
 <p align="center">
   <i>"Don't panic! My automated tests will save the day."</i>
 </p>
-
-### 👾 Contribution Pac-Man
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/output/pacman-contribution-graph.svg">
-  <img alt="pacman-contribution-graph" src="https://raw.githubusercontent.com/AndF1ll3r/AndF1ll3r/output/pacman-contribution-graph.svg">
-</picture>
-
-<sub><i>"Quality is never an accident; it is always the result of intelligent effort."</i></sub>
 
 Here are some [🦜 party parrots](https://cultofthepartyparrot.com):
 
