@@ -37,7 +37,11 @@ and occasionally ruin a developer's day. All in good faith, of course. 🤝
 <code>404 • Bugs not found (yet)</code>
 
 </div>
-### 💭 `$ qa --mindset`
+<h3>🔭 <code>$ currently --exploring</code></h3>
+
+Making my <strong>Cypress</strong> suites cleaner, smarter, and easier to maintain with <code>custom commands</code>, <code>fixtures</code>, and better <code>test data management</code>.
+
+<h3>💭 <code>$ qa --mindset</code></h3>
 
 ```javascript
 it('should survive a curious user', () => {
@@ -45,7 +49,13 @@ it('should survive a curious user', () => {
 })
 ```
 
-> The happy path is cool, but have you tried clicking twice?
+> 💡 *The happy path is cool, but have you tried clicking twice?*
+
+---
+
+<div align="center">
+  <code>🐛 404 • Bugs not found (yet)</code>
+</div>
 
 ### 👾 Contribution Pac-Man
 
