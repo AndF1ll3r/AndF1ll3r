@@ -1,8 +1,23 @@
-# Hey, I'm Thiago!
+# Hey, I'm Thiago! 👋
 
-I'm a QA analyst with **6+ years of experience** and a soft spot for edge cases. I write **UI (E2E)** and **API** tests to cover the happy path and see what happens when things go sideways.
+🐛 Breaking things so users don't have to.
 
-I work with **Cypress**, **Postman**, **JavaScript**, and **Node.js**, and run tests in CI with **GitHub Actions**. Lately, I've been using custom commands, fixtures, and test data to make my Cypress suites easier to maintain.
+I'm a **QA Analyst with 6+ years of experience** and a healthy obsession with edge cases. I build automated **UI (E2E)** and **API tests** to make sure things work as expected — even when users get creative.
+
+### ⚡ What's in my toolbox?
+
+- 🧪 **Cypress** — Making sure the UI behaves itself.
+- 📡 **Postman** — Checking what's going on under the hood.
+- 🟨 **JavaScript & Node.js** — Making automation happen.
+- ⚙️ **GitHub Actions** — Catching bugs before they hit production.
+
+### 🔭 Currently exploring
+
+Making my Cypress suites cleaner, smarter, and easier to maintain with custom commands, fixtures, and better test data management.
+
+### 💭 My QA mindset
+
+> The happy path is cool, but have you tried clicking twice?
 
 ### 👾 Contribution Pac-Man
 
