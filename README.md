@@ -1,16 +1,42 @@
-# Hey, I'm Thiago! 👋
+<div align="center">
 
-🐛 Breaking things so users don't have to.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=00D9A3&center=true&vCenter=true&width=550&lines=Hey%2C+I'm+Thiago+%F0%9F%91%8B;QA+Automation+Engineer;Professional+Bug+Hunter;It+works+on+my+machine...+right%3F" alt="Typing SVG" />
 
-I'm a **QA Analyst with 6+ years of experience** and a healthy obsession with edge cases. I build automated **UI (E2E)** and **API tests** to make sure things work as expected — even when users get creative.
+`QA Analyst` • `Automation` • `6+ years of experience`
 
-### ⚡ What's in my toolbox?
+</div>
 
-- 🧪 **Cypress** — Making sure the UI behaves itself.
-- 📡 **Postman** — Checking what's going on under the hood.
-- 🟨 **JavaScript & Node.js** — Making automation happen.
-- ⚙️ **GitHub Actions** — Catching bugs before they hit production.
+---
 
+### 🕹️ `$ whoami`
+
+I'm Thiago, a **QA Analyst** with a soft spot for edge cases
+and a habit of asking *"what if?"*
+
+I write **UI (E2E)** and **API tests**, automate repetitive stuff
+and occasionally ruin a developer's day. All in good faith, of course. 🤝
+
+### ⚡ `$ tech --stack`
+
+![Cypress](https://img.shields.io/badge/Cypress-161B22?style=for-the-badge&logo=cypress&logoColor=69D3A7)
+![Postman](https://img.shields.io/badge/Postman-161B22?style=for-the-badge&logo=postman&logoColor=FF6C37)
+![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Node.js](https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-161B22?style=for-the-badge&logo=githubactions&logoColor=2088FF)
+
+### 🧠 `$ currently --learning`
+
+- Making Cypress suites cleaner and easier to maintain.
+- Building reusable custom commands and fixtures.
+- Improving test data management and CI workflows.
+
+---
+
+<div align="center">
+
+<code>404 • Bugs not found (yet)</code>
+
+</div>
 ### 🔭 Currently exploring
 
 Making my Cypress suites cleaner, smarter, and easier to maintain with custom commands, fixtures, and better test data management.
