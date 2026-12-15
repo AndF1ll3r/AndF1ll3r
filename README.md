@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=00D9A3&center=true&vCenter=true&width=550&lines=Hey%2C+I'm+Thiago+%F0%9F%91%8B;QA+Automation+Engineer;Professional+Bug+Hunter;It+works+on+my+machine...+right%3F" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=00D9A3&center=true&vCenter=true&width=550&lines=Hey%2C+I'm+Thiago;QA+Automation+Engineer;Professional+Bug+Hunter;It+works+on+my+machine...+right%3F" alt="Typing SVG" />
 
 `QA Analyst` • `Automation` • `6+ years of experience`
 
