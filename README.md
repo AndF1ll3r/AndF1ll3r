@@ -37,11 +37,13 @@ and occasionally ruin a developer's day. All in good faith, of course. 🤝
 <code>404 • Bugs not found (yet)</code>
 
 </div>
-### 🔭 Currently exploring
+### 💭 `$ qa --mindset`
 
-Making my Cypress suites cleaner, smarter, and easier to maintain with custom commands, fixtures, and better test data management.
-
-### 💭 My QA mindset
+```javascript
+it('should survive a curious user', () => {
+  cy.get('button').dblclick()
+})
+```
 
 > The happy path is cool, but have you tried clicking twice?
 
