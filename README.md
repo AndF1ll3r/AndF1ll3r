@@ -8,7 +8,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=28&duration=1500&pause=3000&color=98FB98&center=true&vCenter=true&repeat=false&width=520&height=65&lines=HEY%2C+I%27M+THIAGO" alt="Hey, I'm Thiago" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=28&duration=1500&pause=3000&color=98FB98&center=true&vCenter=true&repeat=false&width=520&height=65&lines=HEY%2C+I%27M+THIAGO" alt="Hey, I'm F1ll3r" />
 
 <br>
 
