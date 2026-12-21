@@ -1,4 +1,12 @@
 <div align="center">
+  <img  
+    src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" 
+    width="100%" 
+    style="max-width:100%; height:auto;"
+  />
+</div>
+
+<div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=28&duration=1500&pause=3000&color=98FB98&center=true&vCenter=true&repeat=false&width=520&height=65&lines=HEY%2C+I%27M+THIAGO" alt="Hey, I'm Thiago" />
 
